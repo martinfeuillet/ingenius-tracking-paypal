@@ -1,0 +1,211 @@
+# Copyright (C) 2026 Ingenius
+# This file is distributed under the GPL-2.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: Ingenius Tracking Paypal 2.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ingenius-tracking-paypal\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Polish\n"
+"Language: pl_PL\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-06-23T15:36:05+00:00\n"
+"PO-Revision-Date: 2026-06-23 15:00+0000\n"
+"X-Generator: WP-CLI 2.10.0\n"
+"X-Domain: ingenius-tracking-paypal\n"
+
+#. Plugin Name of the plugin
+#: ingenius-tracking-paypal.php
+msgid "Ingenius Tracking Paypal"
+msgstr ""
+
+#. Description of the plugin
+#: ingenius-tracking-paypal.php
+msgid "This plugin retrieves tracking numbers and carrier data when an order is paid by paypal and then sends this information to WooCommerce Paypal Payment."
+msgstr ""
+
+#. Author of the plugin
+#: ingenius-tracking-paypal.php
+msgid "Ingenius"
+msgstr ""
+
+#. Author URI of the plugin
+#: ingenius-tracking-paypal.php
+msgid "https://ingenius.agency/"
+msgstr ""
+
+#: admin/classes/class-ingenius-tracking-paypal-admin-sync.php:21
+msgid "Synchronisation PayPal Tracking"
+msgstr ""
+
+#: admin/classes/class-ingenius-tracking-paypal-admin-sync.php:22
+#: admin/classes/class-ingenius-tracking-paypal-order.php:683
+msgid "PayPal Tracking"
+msgstr ""
+
+#: admin/classes/class-ingenius-tracking-paypal-admin-sync.php:34
+msgid "Vous n'avez pas les droits suffisants pour accéder à cette page."
+msgstr ""
+
+#: admin/classes/class-ingenius-tracking-paypal-admin-sync.php:50
+msgid "Action non autorisée."
+msgstr ""
+
+#: admin/classes/class-ingenius-tracking-paypal-admin-sync.php:67
+msgid "Aucune commande à synchroniser."
+msgstr ""
+
+#: admin/classes/class-ingenius-tracking-paypal-admin-sync.php:69
+msgid "%d commande reste en attente car elle n'a pas pu être synchronisée."
+msgid_plural "%d commandes restent en attente car elles n'ont pas pu être synchronisées."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/classes/class-ingenius-tracking-paypal-admin-sync.php:78
+msgid "%d commande synchronisée."
+msgid_plural "%d commandes synchronisées."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/classes/class-ingenius-tracking-paypal-api-connection.php:75
+msgid "Failed to retrieve token: %s"
+msgstr ""
+
+#: admin/classes/class-ingenius-tracking-paypal-api-connection.php:83
+msgid "Réponse invalide lors de la récupération du Token Paypal"
+msgstr ""
+
+#: admin/classes/class-ingenius-tracking-paypal-check-dependencies.php:23
+msgid "<b>%s</b> requires WooCommerce. Please enable it to continue."
+msgstr ""
+
+#: admin/classes/class-ingenius-tracking-paypal-check-dependencies.php:27
+msgid "<b>%s</b> requires WooCommerce PayPal Payments or FunnelKit PayPal. Please enable one of them to continue."
+msgstr ""
+
+#: admin/classes/class-ingenius-tracking-paypal-order.php:258
+msgid "Impossible de récupérer un token PayPal, le suivi n'a pas été envoyé."
+msgstr ""
+
+#: admin/classes/class-ingenius-tracking-paypal-order.php:273
+msgid "Impossible de trouver l'ID de commande PayPal, le suivi n'a pas été envoyé."
+msgstr ""
+
+#: admin/classes/class-ingenius-tracking-paypal-order.php:298
+msgid "Impossible de récupérer la commande PayPal %1$s (code %2$d). %3$s"
+msgstr ""
+
+#: admin/classes/class-ingenius-tracking-paypal-order.php:347
+msgid "Impossible de récupérer la capture PayPal %1$s (code %2$d). %3$s"
+msgstr ""
+
+#. translators: %s: exception message.
+#: admin/classes/class-ingenius-tracking-paypal-order.php:364
+msgid "Exception lors de l'envoi du tracking vers PayPal: %s"
+msgstr ""
+
+#: admin/classes/class-ingenius-tracking-paypal-order.php:632
+msgid "Transporteur inconnu lors de la sauvegarde de la commande"
+msgstr ""
+
+#: admin/classes/class-ingenius-tracking-paypal-order.php:634
+msgid "Le transporteur \"%1$s\" utilisé pour la commande #%2$d n'est pas reconnu. Veuillez vérifier et mettre à jour les informations si nécessaire."
+msgstr ""
+
+#: admin/classes/class-ingenius-tracking-paypal-order.php:683
+msgid "PayPal Tracking - erreur"
+msgstr ""
+
+#: admin/classes/class-ingenius-tracking-paypal-order.php:699
+msgid "(inconnu)"
+msgstr ""
+
+#: admin/classes/class-ingenius-tracking-paypal-order.php:700
+msgid "capture"
+msgstr ""
+
+#: admin/classes/class-ingenius-tracking-paypal-order.php:700
+msgid "commande PayPal"
+msgstr ""
+
+#: admin/classes/class-ingenius-tracking-paypal-order.php:710
+msgid "Tracking \"%1$s\" envoyé à PayPal (%2$s %3$s)."
+msgstr ""
+
+#: admin/classes/class-ingenius-tracking-paypal-order.php:723
+msgid "Erreur lors de l'envoi du tracking \"%1$s\" (%2$s %3$s). Code %4$d. %5$s"
+msgstr ""
+
+#: admin/classes/class-ingenius-tracking-paypal-order.php:748
+msgid "Réponse vide retournée par PayPal."
+msgstr ""
+
+#: admin/partials/ingenius-tracking-paypal-admin-display.php:17
+msgid "Synchronisation des suivis PayPal"
+msgstr ""
+
+#: admin/partials/ingenius-tracking-paypal-admin-display.php:19
+msgid "Envoyez ou renvoyez en masse les numéros de suivi vers PayPal pour les commandes PayPal éligibles."
+msgstr ""
+
+#: admin/partials/ingenius-tracking-paypal-admin-display.php:26
+msgid "Synchroniser maintenant"
+msgstr ""
+
+#: admin/partials/ingenius-tracking-paypal-admin-display.php:27
+msgid "Synchronisation en cours…"
+msgstr ""
+
+#: admin/partials/ingenius-tracking-paypal-admin-display.php:38
+msgid "Veuillez patienter pendant la synchronisation…"
+msgstr ""
+
+#: admin/partials/ingenius-tracking-paypal-admin-display.php:39
+msgid "Une erreur est survenue pendant la synchronisation."
+msgstr ""
+
+#: admin/partials/ingenius-tracking-paypal-admin-display.php:40
+msgid "%d commandes synchronisées."
+msgstr ""
+
+#: admin/partials/ingenius-tracking-paypal-admin-display.php:44
+msgid "En attente"
+msgstr ""
+
+#: admin/partials/ingenius-tracking-paypal-admin-display.php:48
+msgid "Envoyés"
+msgstr ""
+
+#: admin/partials/ingenius-tracking-paypal-admin-display.php:52
+msgid "Total suivis"
+msgstr ""
+
+#: admin/partials/ingenius-tracking-paypal-admin-display.php:68
+msgid "Toutes les commandes disponibles sont déjà synchronisées."
+msgstr ""
+
+#: admin/partials/ingenius-tracking-paypal-admin-display.php:71
+msgid "Seules les commandes PayPal compatibles possédant un numéro de suivi seront traitées."
+msgstr ""
+
+#: includes/class-ingenius-tracking-paypal-activator.php:12
+msgid "<b>%s</b> requires WooCommerce. Please install and activate WooCommerce."
+msgstr ""
+
+#: includes/class-ingenius-tracking-paypal-activator.php:17
+msgid "<b>%s</b> requires WooCommerce PayPal Payments or FunnelKit PayPal. Please install and activate one of them."
+msgstr ""
+
+#: public/class-ingenius-tracking-paypal-public.php:67
+msgid "Card number"
+msgstr "Numer karty"
+
+#: public/class-ingenius-tracking-paypal-public.php:68
+msgid "MM / YY"
+msgstr "MM / RR"
+
+#: public/class-ingenius-tracking-paypal-public.php:69
+msgid "CVV"
+msgstr "CVV"

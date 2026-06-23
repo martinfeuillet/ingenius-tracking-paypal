@@ -53,8 +53,8 @@
                 return cardFields;
             }
 
-            patchField(cardFields, 'NumberField', getPlaceholder('number', 'Numero de carte'));
-            patchField(cardFields, 'ExpiryField', getPlaceholder('expiry', 'MM / AA'));
+            patchField(cardFields, 'NumberField', getPlaceholder('number', 'Card number'));
+            patchField(cardFields, 'ExpiryField', getPlaceholder('expiry', 'MM / YY'));
             patchField(cardFields, 'CVVField', getPlaceholder('cvv', 'CVV'));
 
             cardFields.__itpPlaceholdersPatched = true;
