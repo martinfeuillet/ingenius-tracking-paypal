@@ -9,12 +9,12 @@ if ( ! class_exists( 'Ingenius_Tracking_Paypal_Activator' ) ) {
 		public static function activate() {
 			if ( ! is_plugin_active( 'woocommerce/woocommerce.php' ) ) {
 				deactivate_plugins( plugin_basename( __FILE__ ) );
-				wp_die( sprintf( __( '<b>%s</b> requires WooCommerce. Please install and activate WooCommerce.', TEXT_DOMAIN ), PLUGIN_NAME ) );
+				wp_die( sprintf( __( '<b>%s</b> requires WooCommerce. Please install and activate WooCommerce.', 'ingenius-tracking-paypal' ), PLUGIN_NAME ) );
 			}
 
 			if ( ! self::is_supported_paypal_gateway_active() ) {
 				deactivate_plugins( plugin_basename( __FILE__ ) );
-				wp_die( sprintf( __( '<b>%s</b> requires WooCommerce PayPal Payments or FunnelKit PayPal. Please install and activate one of them.', TEXT_DOMAIN ), PLUGIN_NAME ) );
+				wp_die( sprintf( __( '<b>%s</b> requires WooCommerce PayPal Payments or FunnelKit PayPal. Please install and activate one of them.', 'ingenius-tracking-paypal' ), PLUGIN_NAME ) );
 			}
 		}
 

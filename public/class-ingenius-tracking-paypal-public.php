@@ -64,9 +64,9 @@ if ( ! class_exists( 'Ingenius_Tracking_Paypal_Public' ) ) {
 				'itpFunnelKitCardFields',
 				array(
 					'placeholders' => array(
-						'number' => __( 'Numéro de carte', TEXT_DOMAIN ),
-						'expiry' => __( 'MM / AA', TEXT_DOMAIN ),
-						'cvv'    => __( 'CVV', TEXT_DOMAIN ),
+						'number' => __( 'Numéro de carte', 'ingenius-tracking-paypal' ),
+						'expiry' => __( 'MM / AA', 'ingenius-tracking-paypal' ),
+						'cvv'    => __( 'CVV', 'ingenius-tracking-paypal' ),
 					),
 				)
 			);
